@@ -1,0 +1,65 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }/* styles.css */
+body, html, #root { height: 100%; margin: 0; font-family: Inter, Arial, sans-serif; }
+.page { display:flex; flex-direction:column; min-height:100vh; background:#f6fbff; }
+.header { display:flex; justify-content:space-between; align-items:center; padding:18px 28px; background:linear-gradient(90deg,#0ea5e9, #60a5fa); color:white; }
+.brand { display:flex; gap:12px; align-items:center; }
+.logo { font-size:34px; background:rgba(255,255,255,0.12); padding:10px; border-radius:10px; }
+.sub { font-size:12px; opacity:0.9; }
+.health { text-align:right; font-size:14px; }
+.health.healthy { color:#d1fae5; }
+.health.down { color:#fee2e2; }
+
+.main-grid { display:grid; grid-template-columns: 280px 1fr 280px; gap:18px; padding:20px; flex:1; }
+.card { background:white; padding:14px; border-radius:10px; box-shadow:0 2px 8px rgba(15,23,42,0.06); margin-bottom:12px; }
+.left, .right { display:flex; flex-direction:column; }
+
+.center .panel { background: white; padding:18px; border-radius:10px; box-shadow:0 6px 20px rgba(2,6,23,0.06); min-height:420px; }
+.recorder { margin:10px 0; }
+.btn { padding:8px 12px; border:none; border-radius:8px; cursor:pointer; }
+.btn-record { background: #059669; color:white; }
+.btn-stop { background: #ef4444; color:white; }
+
+.chat-pane { border:1px solid #eef2ff; padding:12px; margin-top:12px; height:260px; overflow:auto; border-radius:8px; background:#f8fafc; }
+.chat-msg { margin:8px 0; display:flex; }
+.chat-msg.user { justify-content:flex-end; }
+.bubble { padding:10px 12px; border-radius:14px; max-width:78%; background: #eef2ff; }
+.chat-msg.user .bubble { background: #dbeafe; }
+.placeholder { color:#94a3b8; padding:20px; }
+
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

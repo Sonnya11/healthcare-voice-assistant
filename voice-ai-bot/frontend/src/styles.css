@@ -1,0 +1,32 @@
+/* styles.css */
+body, html, #root { margin:0; height:100%; font-family: Inter, Arial, sans-serif; background:#f6fbff; }
+.page { display:flex; flex-direction:column; min-height:100vh; }
+.header { display:flex; justify-content:space-between; align-items:center; padding:14px 20px; background:linear-gradient(90deg,#0ea5e9,#60a5fa); color:white; }
+.brand { display:flex; gap:12px; align-items:center; }
+.logo { font-size:28px; padding:8px; background:rgba(255,255,255,0.12); border-radius:8px; }
+.sub { font-size:12px; opacity:0.9; }
+
+.main-grid { display:grid; grid-template-columns: 260px 1fr 320px; gap:18px; padding:18px; flex:1; }
+.card { background:white; padding:14px; border-radius:10px; box-shadow:0 6px 20px rgba(2,6,23,0.06); }
+.panel { background:white; padding:18px; border-radius:10px; min-height:420px; }
+
+.recorder { margin-top:12px; }
+.btn { padding:8px 12px; border-radius:8px; border:none; cursor:pointer; background:#0a74da; color:white; }
+.btn.small { padding:6px 10px; background:rgba(255,255,255,0.12); color:white; }
+.btn-record { background:#059669; }
+.btn-stop { background:#ef4444; }
+
+.chat-pane { border:1px solid #eef3ff; padding:12px; margin-top:12px; height:320px; overflow:auto; border-radius:8px; background:#f8fafc; }
+.chat-msg { margin:8px 0; display:flex; }
+.chat-msg.user { justify-content:flex-end; }
+.bubble { padding:10px 12px; border-radius:14px; max-width:78%; }
+.chat-msg.user .bubble { background:#dbeafe; }
+.chat-msg.bot .bubble { background:#fff3cd; }
+
+.modal { position:fixed; inset:0; background:rgba(0,0,0,0.45); display:flex; align-items:center; justify-content:center; z-index:50; }
+.modal-content { background:white; padding:16px; border-radius:10px; width:380px; max-height:90vh; overflow:auto; }
+.modal-content input, .modal-content textarea { width:100%; padding:8px; margin:8px 0; border-radius:6px; border:1px solid #ddd; }
+
+.recorder .btn { width:100%; font-weight:600; }
+
+.left .card { display:flex; flex-direction:column; gap:12px; align-items:flex-start; }
